@@ -12,3 +12,6 @@ dados_brutos/
 
 venv/
 __pycache__/
+.vscode/
+
+!requirements.txt
