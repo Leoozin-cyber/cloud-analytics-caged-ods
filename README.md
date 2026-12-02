@@ -4,7 +4,7 @@ Projeto prático da disciplina de **Computação em Nuvem / Engenharia de Softwa
 
 - **Tema:** 8 — Dinâmica de Emprego Formal e Turnover Setorial sob recorte interseccional (ODS 5: Igualdade de Gênero e ODS 18: Igualdade Étnico-Racial).
 - **Base Pública Oficial:** Microdados de Movimentações do **Novo CAGED** (Ministério do Trabalho e Emprego — PDET), competência `202610` (4.212.133 registros processados).
-- **Dashboard Online:** *(inserir URL do Streamlit Community Cloud após o deploy)*
+- **Dashboard Online:** *https://cloud-analytics-caged-ods-mqrwfpf9z2dhhqb5i95pjg.streamlit.app/*
 - **Integrantes:** *Alex Augusto da Cruz Gomes Júnior e Leonardo Góes Santos Cavalcante*
 
 ---
