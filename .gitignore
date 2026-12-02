@@ -1,0 +1,14 @@
+dados_brutos/
+*.txt
+*.csv
+*.7z
+*.xlsx
+
+.env
+*.tfvars
+.terraform/
+*.tfstate
+*.tfstate.*
+
+venv/
+__pycache__/
